@@ -1,11 +1,5 @@
 streamlit
+scikit-learn==1.9.1
 pandas
 numpy
-scikit-learn
-xgboost
-imbalanced-learn
-shap
 joblib
-matplotlib
-seaborn
-jupyter
